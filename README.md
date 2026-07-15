@@ -46,7 +46,7 @@ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:20px;
 padding:30px;
 }
-.card{
+card{
 background:white;
 padding:20px;
 border-radius:10px;
